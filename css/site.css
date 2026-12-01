@@ -400,6 +400,17 @@ html[dir="rtl"] .marquee{animation-name:slide-rtl}
 .kv{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;font-size:.95rem;margin-top:20px}
 .kv dt{color:var(--muted);font:500 .85rem/1.6 var(--mono)}
 .kv dd{margin:0}
+/* policy pages: privacy, terms, refunds. English text, so the article stays left-to-right in every language. */
+.policy{padding:clamp(40px,6vw,88px) var(--card-pad)}
+.policy > *{max-width:68ch}
+.policy h1{font-size:clamp(2.2rem,4.6vw,3.6rem)}
+.policy .updated{font:500 .78rem/1.4 var(--mono);letter-spacing:.05em;color:var(--muted);margin-top:14px}
+.policy .lede{margin-top:14px}
+.policy h2{font-size:clamp(1.2rem,1.8vw,1.4rem);line-height:1.2;margin-top:32px;padding-top:20px;border-top:1px solid var(--line)}
+.policy p,.policy ul{margin-top:12px}
+.policy ul{margin-bottom:0;padding-inline-start:1.2em;display:grid;gap:6px}
+.policy a{color:var(--brand-deep)}
+.policy .also{margin-top:36px;padding-top:20px;border-top:1px solid var(--line-strong);font-size:.92rem;color:var(--muted)}
 .catering-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
 .pricelist{display:grid}
 .pricelist > div{display:grid;grid-template-columns:minmax(10em,1fr) auto;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);align-items:baseline}
