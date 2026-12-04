@@ -271,7 +271,7 @@
     const loc = cart.state.location; const r = form.querySelector("input[name=location][value='" + loc + "']"); if (r) r.checked = true;
     form.addEventListener("change", e => { if (e.target.name === "location") { cart.state.location = e.target.value; cart.save(); } });
     const payOnline = form.querySelector("input[name=tender][value=online]");
-    if (payOnline && form.dataset.paymentsEnabled !== "true") { payOnline.disabled = true; const card = payOnline.closest(".radio-card"); if (card) card.style.opacity = ".5"; const pk = form.querySelector("input[name=tender][value=pickup]"); if (pk) pk.checked = true; }
+    if (payOnline && form.dataset.paymentsEnabled !== "true") { payOnline.disabled = true; const card = payOnline.closest(".radio-card"); if (card) card.classList.add("soon"); const pk = form.querySelector("input[name=tender][value=pickup]"); if (pk) pk.checked = true; }
     form.addEventListener("submit", async e => {
       e.preventDefault();
       if (!cart.state.items.length) { toast(t("checkout.emptyErr", "Your ticket is empty.")); return; }
