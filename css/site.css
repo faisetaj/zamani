@@ -281,6 +281,10 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}
 .radio-card > span > .price{grid-row:1;grid-column:2}
 .radio-card input:checked + span{border-color:var(--brand);background:rgba(30,107,79,.08)}
 .radio-card input:focus-visible + span{outline:2px solid var(--brand);outline-offset:2px}
+.radio-card .brands{font-family:var(--mono);font-size:.78rem;letter-spacing:.02em;margin-top:4px}
+.radio-card .soon-note{display:none;color:var(--brand)}
+.radio-card.soon > span{border-style:dashed;cursor:default}
+.radio-card.soon .soon-note{display:block}
 .notice{border:1px solid var(--line-strong);border-radius:var(--r-lg);padding:14px 16px;font-size:.9rem;background:var(--paper-2);display:flex;gap:12px;align-items:flex-start}
 .notice.brass{border-color:var(--accent);background:rgba(185,138,46,.1)}
 .notice svg{flex:none;width:18px;height:18px;margin-top:2px}
