@@ -108,7 +108,7 @@ function renderJsonLd(pageKind, locId) {
   const node = l => ({
     "@type": l.kind.includes("restaurant") ? ["Restaurant", "GroceryStore"] : "GroceryStore",
     "@id": `${SITE}/${l.slug}/#place`, name: l.fullName, url: `${SITE}/${l.slug}/`, telephone: l.phoneNote ? undefined : l.phoneE164, image: `${SITE}/${l.photo}`,
-    servesCuisine: l.kind.includes("restaurant") ? ["Lebanese", "Mediterranean", "Middle Eastern", "Halal"] : undefined,
+    servesCuisine: l.kind.includes("restaurant") ? ["Mediterranean", "Middle Eastern", "Halal"] : undefined,
     priceRange: "$$", acceptsReservations: false,
     address: { "@type": "PostalAddress", streetAddress: l.street, addressLocality: l.city, addressRegion: l.state, postalCode: l.zip, addressCountry: "US" },
     geo: { "@type": "GeoCoordinates", latitude: l.geo.lat, longitude: l.geo.lng },
@@ -170,7 +170,7 @@ function renderHeader(prefix, ctx) {
 }
 function renderFooter(prefix) {
   return `<footer class="foot">
-  <div><p class="fh" data-i18n="foot.about">Zamani Grill &amp; Market</p><p data-i18n="foot.blurb">Family-run Lebanese grill and halal market in Spring, Texas since 2008. Fresh ingredients, fire-grilled kabobs, and the same halal meat and spices for your own kitchen.</p>
+  <div><p class="fh" data-i18n="foot.about">Zamani Grill &amp; Market</p><p data-i18n="foot.blurb">Family-run Mediterranean grill and halal market in Spring, Texas since 2008. Fresh ingredients, fire-grilled kabobs, and the same halal meat and spices for your own kitchen.</p>
     <p style="margin-top:12px"><a href="https://www.facebook.com/zamanimarketgrill" rel="noopener" target="_blank">Facebook</a></p></div>
   ${renderFooterNap(prefix)}
   <div><p class="fh" data-i18n="foot.visit">Visit</p><ul>${NAV.slice(1).map(([f, key, i18n, label]) => `<li><a href="${prefix}${key}" data-i18n="${i18n}">${label}</a></li>`).join("")}<li><a href="${prefix}privacy" data-i18n="foot.privacy">Privacy policy</a></li><li><a href="${prefix}terms/" data-i18n="foot.terms">Terms &amp; conditions</a></li><li><a href="${prefix}refunds/" data-i18n="foot.refunds">Refund policy</a></li></ul></div>
